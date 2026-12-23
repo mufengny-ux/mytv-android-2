@@ -17,7 +17,7 @@ object Constants {
     /**
      * IPTV源地址
      */
-    const val IPTV_SOURCE_URL = "https://mufengny-ux.github.io/iptv-api/result.m3u
+    const val IPTV_SOURCE_URL = "https://mufengny-ux.github.io/iptv-api/result.m3u"
     
 
     /**
@@ -28,7 +28,7 @@ object Constants {
     /**
      * 节目单XML地址
      */
-    const val EPG_XML_URL = "https://mufengny-ux.github.io/iptv-api/epq.gz
+    const val EPG_XML_URL = "https://mufengny-ux.github.io/iptv-api/epq.gz"
     
 
     /**
